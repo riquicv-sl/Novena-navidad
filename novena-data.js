@@ -42,23 +42,23 @@ Tú que vives y reinas por los siglos de los siglos. Amén.`,
     estribillo: "¡Ven, oh Señor, nuestro Salvador, ven a encender tu luz de amor!",
     estrofas: [
       {
-        texto: "Oh Palabra eterna, del Padre esplendor,\nque te hiciste carne como nosotros,\nlíbranos de la noche del error.",
+        texto: "Oh Palabra eterna, del Padre esplendor,\nque te hiciste carne por amor,\nlíbranos de la noche del error.",
         referencia: "Basado en Juan 1,14"
       },
       {
-        texto: "Oh Sabiduría que todo lo guías,\nven a enseñarnos la senda de paz;\nsé Tú el lucero que alumbra los días.",
+        texto: "Oh Sabiduría, que todo lo guías,\nven a enseñarnos de la paz las vías;\nsé Tú el lucero que alumbra los días.",
         referencia: "Basado en Isaías 11,2"
       },
       {
-        texto: "Emmanuel prometido, Rey de las naciones,\nesperanza del alma y del corazón,\nven a reinar en nuestros hogares.",
+        texto: "Emmanuel prometido, Rey de toda nación,\nesperanza del alma y del corazón,\nven a reinar en nuestro hogar y en la oración.",
         referencia: "Basado en Isaías 7,14"
       },
       {
-        texto: "Estrella del alba, lucero sin fin,\nque anuncias la gracia y la salvación,\nven a traernos tu luz celestial.",
+        texto: "Estrella del alba, lucero inmortal,\nque anuncias la salvación, la gracia sin igual,\nven a traernos tu luz celestial.",
         referencia: "Basado en 2 Pedro 1,19"
       },
       {
-        texto: "Jesús de Belén, en pesebre acostado,\nven a nacer en nuestro interior;\nque tu humildad nos deje transformados.",
+        texto: "Jesús de Belén, en pesebre, sin hogar,\nven a nacer en nosotros y habitar,\nque tu humildad nos pueda transformar.",
         referencia: "Basado en Lucas 2,7"
       }
     ]

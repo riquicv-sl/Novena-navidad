@@ -43,23 +43,23 @@ Tu que vives e reinas pelos séculos dos séculos. Amém.`,
     estribillo: "Vem, ó Senhor, nosso Salvador, vem acender tua luz de amor!",
     estrofas: [
       {
-        texto: "Ó Palavra eterna, do Pai esplendor,\nque te fizeste carne como nós,\nlivra-nos da noite do erro e da dor.",
+        texto: "Ó Palavra eterna, do Pai esplendor,\nque te fizeste carne por amor,\nlivra-nos da noite do erro e da dor.",
         referencia: "Baseado em João 1,14"
       },
       {
-        texto: "Ó Sabedoria que tudo conduz,\nvem nos ensinar o caminho da paz;\nsê tu a estrela que a todos dá luz.",
+        texto: "Ó Sabedoria, que tudo guia,\nvem ensinar-nos da paz a via;\nsê tu a estrela que ilumina o dia.",
         referencia: "Baseado em Isaías 11,2"
       },
       {
-        texto: "Emanuel prometido, Rei das nações,\nque o povo esperava com fé e oração,\nvem reinar em nossos lares e corações.",
+        texto: "Emanuel prometido, Rei das nações,\nque o povo esperava com fé e orações,\nvem reinar em nossos lares e corações.",
         referencia: "Baseado em Isaías 7,14"
       },
       {
-        texto: "Estrela da manhã, luz sem fim,\nque anuncias a graça e a salvação,\nvem trazer-nos tua luz celestial.",
+        texto: "Estrela da manhã, luz imortal,\nque anuncias a salvação, a graça sem igual,\nvem trazer-nos tua luz celestial.",
         referencia: "Baseado em 2 Pedro 1,19"
       },
       {
-        texto: "Jesus de Belém, na manjedoura deitado,\nvem nascer em nosso interior;\nque tua humildade nos deixe transformados.",
+        texto: "Jesus de Belém, na manjedoura, sem lar,\nvem nascer em nós e habitar,\nque tua humildade nos possa transformar.",
         referencia: "Baseado em Lucas 2,7"
       }
     ]
