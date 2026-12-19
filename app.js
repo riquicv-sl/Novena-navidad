@@ -8,6 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const DATA = { es: NOVENA_DATA, pt: NOVENA_DATA_PT };
   const FONT_SCALES = [0.9, 1.2, 1.4];
   const DEFAULT_FONT_SCALE = 1.2;
+  // Desde este día la oración inicial ya no dice "Al comenzar esta novena..."
+  const DIA_NOVENA_EN_CURSO = 3;
 
   function detectLanguage() {
     const nav = (navigator.language || 'es').toLowerCase();
@@ -200,7 +202,6 @@ document.addEventListener('DOMContentLoaded', () => {
     titleOracionInicial.textContent = d.oracionInicial.titulo;
     titleOracionFinal.textContent = d.oracionFinal.titulo;
     titleGozos.textContent = d.gozos.titulo;
-    textOracionInicial.textContent = d.oracionInicial.texto;
     textOracionFinal.textContent = d.oracionFinal.texto;
     textGozosEstribillo.textContent = d.gozos.estribillo;
 
@@ -226,6 +227,21 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // La oración inicial abre con "Al comenzar esta novena..." solo los primeros días;
+  // desde el día 3 se usa una apertura propia de una novena ya en camino.
+  // Si faltan los datos nuevos, se muestra el texto original sin cambios.
+  function getOracionInicialTexto() {
+    const o = data().oracionInicial;
+    if (
+      state.currentDay >= DIA_NOVENA_EN_CURSO &&
+      o.aperturaInicial && o.aperturaEnCurso &&
+      o.texto.includes(o.aperturaInicial)
+    ) {
+      return o.texto.replace(o.aperturaInicial, o.aperturaEnCurso);
+    }
+    return o.texto;
+  }
+
   // Resalta el estribillo para guiar la respuesta
   function highlightChorusCard() {
     const chorusCard = document.getElementById('gozos-chorus-card');
@@ -241,6 +257,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     heroDayBadge.textContent = t('dayBadge')(dayInfo.dia);
     heroDayTitle.textContent = dayInfo.titulo;
+
+    // La oración inicial depende del día (ver getOracionInicialTexto)
+    textOracionInicial.textContent = getOracionInicialTexto();
 
     // Lectura, aviso de paráfrasis, reflexión y petición
     labelLecturaRef.innerHTML = '';

@@ -23,6 +23,9 @@ const NOVENA_DATA_PT = {
 Envia o teu Espírito Santo sobre nós, para que a tua Palavra nos transforme por dentro. Ajuda-nos a preparar em nosso interior um presépio onde o teu Filho possa nascer. Nós te pedimos pela paz do mundo, pela união das nossas famílias e pelo consolo de quem sofre. Que o teu amor vença toda divisão e nos mantenha unidos na paz.
 
 Nós te pedimos em nome de Jesus, nosso Salvador. Amém.`,
+    // A partir do dia 3 o app troca a abertura do texto por uma própria de uma novena já em andamento
+    aperturaInicial: "Ao começar esta Novena de Natal",
+    aperturaEnCurso: "Mais um dia nesta Novena de Natal",
     referencias: ["João 3,16"]
   },
 
