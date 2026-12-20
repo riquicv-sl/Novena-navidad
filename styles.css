@@ -634,6 +634,15 @@ body {
   padding-left: 1.2rem;
 }
 
+/* Respuesta del pueblo, en la línea siguiente al cierre de la lectura */
+.reading-response {
+  display: block;
+  margin-top: 0.2rem;
+}
+.reading-response[hidden] {
+  display: none;
+}
+
 /* Aviso de paráfrasis bajo la lectura */
 .reading-note {
   font-size: calc(0.85rem * var(--font-scale));

@@ -79,6 +79,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const labelLecturaRef = document.getElementById('label-lectura-ref');
   const lecturaCierre = document.getElementById('lectura-cierre');
   const textLecturaCierre = document.getElementById('text-lectura-cierre');
+  const lecturaRespuesta = document.getElementById('lectura-respuesta');
+  const textLecturaRespuesta = document.getElementById('text-lectura-respuesta');
   const textReflexion = document.getElementById('text-reflexion');
   const textPeticion = document.getElementById('text-peticion');
 
@@ -276,6 +278,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const cierre = t('palabraDelSenor') || '';
       textLecturaCierre.textContent = cierre;
       lecturaCierre.hidden = !cierre;
+
+      // Respuesta del pueblo ("Te alabamos, Señor" / "Graças a Deus")
+      if (lecturaRespuesta && textLecturaRespuesta) {
+        const respuesta = t('respuestaLectura') || '';
+        textLecturaRespuesta.textContent = respuesta;
+        lecturaRespuesta.hidden = !respuesta;
+      }
     }
 
     const nota = [];

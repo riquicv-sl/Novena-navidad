@@ -44,6 +44,7 @@ const UI_STRINGS = {
 
     tagLectura: "Palabra de Dios",
     palabraDelSenor: "Palabra del Señor",
+    respuestaLectura: "Te alabamos, Señor",
     lecturaLabel: (ref) => `Lectura bíblica: ${ref}`,
 
     tagReflexion: "Meditación",
@@ -120,6 +121,7 @@ const UI_STRINGS = {
 
     tagLectura: "Palavra de Deus",
     palabraDelSenor: "Palavra do Senhor",
+    respuestaLectura: "Graças a Deus",
     lecturaLabel: (ref) => `Leitura bíblica: ${ref}`,
 
     tagReflexion: "Meditação",
