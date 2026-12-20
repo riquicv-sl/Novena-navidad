@@ -43,6 +43,7 @@ const UI_STRINGS = {
     reminderStart: "Los invitamos a entonar un villancico tradicional en familia para preparar el corazón antes de orar.",
 
     tagLectura: "Palabra de Dios",
+    palabraDelSenor: "Palabra del Señor",
     lecturaLabel: (ref) => `Lectura bíblica: ${ref}`,
 
     tagReflexion: "Meditación",
@@ -118,6 +119,7 @@ const UI_STRINGS = {
     reminderStart: "Convidamos vocês a cantar uma canção de Natal tradicional em família para preparar o coração antes de rezar.",
 
     tagLectura: "Palavra de Deus",
+    palabraDelSenor: "Palavra do Senhor",
     lecturaLabel: (ref) => `Leitura bíblica: ${ref}`,
 
     tagReflexion: "Meditação",

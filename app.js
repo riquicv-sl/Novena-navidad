@@ -77,6 +77,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const textLecturaBiblica = document.getElementById('text-lectura-biblica');
   const textLecturaNota = document.getElementById('text-lectura-nota');
   const labelLecturaRef = document.getElementById('label-lectura-ref');
+  const lecturaCierre = document.getElementById('lectura-cierre');
+  const textLecturaCierre = document.getElementById('text-lectura-cierre');
   const textReflexion = document.getElementById('text-reflexion');
   const textPeticion = document.getElementById('text-peticion');
 
@@ -268,6 +270,13 @@ document.addEventListener('DOMContentLoaded', () => {
     labelLecturaRef.append(refIcon, ' ', t('lecturaLabel')(dayInfo.lectura.referencia));
 
     textLecturaBiblica.textContent = dayInfo.lectura.texto;
+
+    // Fórmula de cierre de la lectura ("Palabra del Señor"), en negrita
+    if (lecturaCierre && textLecturaCierre) {
+      const cierre = t('palabraDelSenor') || '';
+      textLecturaCierre.textContent = cierre;
+      lecturaCierre.hidden = !cierre;
+    }
 
     const nota = [];
     if (dayInfo.lectura.esParafrasis) nota.push(dayInfo.lectura.fuente);
