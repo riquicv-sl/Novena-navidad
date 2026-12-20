@@ -114,10 +114,14 @@ Maria é a primeira discípula e o modelo perfeito da fé. Nela vemos que a gra�
       dia: 3,
       titulo: "A Visitação",
       lectura: {
-        referencia: "Lucas 1,39-45",
+        referencia: "Lucas 1,39-56",
         fuente: FONTE_BIBLICA_PT,
         esParafrasis: true,
-        texto: `Naqueles dias, Maria se pôs a caminho e foi depressa a uma cidade da região montanhosa de Judá. Entrou na casa de Zacarias e saudou Isabel. Assim que Isabel ouviu a saudação de Maria, o menino pulou dentro do seu ventre, e Isabel ficou cheia do Espírito Santo. Então exclamou em voz alta: «Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre! Quem sou eu para que venha me visitar a mãe do meu Senhor? Logo que ouvi a tua saudação, o menino pulou de alegria no meu ventre. Feliz és tu, que acreditaste que vai se cumprir tudo o que o Senhor te disse!».`
+        texto: `Naqueles dias, Maria se pôs a caminho e foi depressa a uma cidade da região montanhosa de Judá. Entrou na casa de Zacarias e saudou Isabel. Assim que Isabel ouviu a saudação de Maria, o menino pulou dentro do seu ventre, e Isabel ficou cheia do Espírito Santo. Então exclamou em voz alta: «Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre! Quem sou eu para que venha me visitar a mãe do meu Senhor? Logo que ouvi a tua saudação, o menino pulou de alegria no meu ventre. Feliz és tu, que acreditaste que vai se cumprir tudo o que o Senhor te disse!».
+
+Então Maria disse: «A minha alma proclama a grandeza do Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque ele olhou para a sua humilde serva. Desde agora todas as gerações me chamarão bem-aventurada, porque o Todo-poderoso fez grandes coisas por mim. Santo é o seu nome! A sua misericórdia chega, de geração em geração, aos que o respeitam. Com a força do seu braço, dispersou os que se enchem de orgulho. Derrubou os poderosos de seus tronos e levantou os humildes. Encheu de bens os que tinham fome e despediu os ricos de mãos vazias. Socorreu Israel, seu servo, lembrando-se da sua misericórdia, como havia prometido aos nossos antepassados, a Abraão e à sua descendência para sempre».
+
+Maria ficou com Isabel cerca de três meses e depois voltou para casa.`
       },
       reflexion: `Logo que recebe o anúncio do anjo, Maria não fica pensando em si mesma: sai depressa para servir a sua parenta Isabel. Basta a sua saudação para que o menino pule de alegria no ventre de Isabel e ela fique cheia do Espírito Santo. É o Espírito quem a faz reconhecer quem está diante dela.
 

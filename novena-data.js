@@ -119,10 +119,14 @@ María es la primera discípula y el modelo perfecto de la fe. En ella vemos que
       imagenVitral: "images/vitral/dia3.jpg",
       imagenOrtodoxo: "images/ortodoxo/dia3.jpg",
       lectura: {
-        referencia: "Lucas 1,39-45",
+        referencia: "Lucas 1,39-56",
         fuente: FUENTE_BIBLICA,
         esParafrasis: true,
-        texto: `Por aquellos días, María se puso en camino y fue de prisa a una ciudad de la región montañosa de Judá. Entró en la casa de Zacarías y saludó a Isabel. En cuanto Isabel oyó el saludo de María, el niño saltó dentro de su vientre, e Isabel quedó llena del Espíritu Santo. Entonces exclamó con voz fuerte: «¡Bendita tú entre todas las mujeres, y bendito el fruto de tu vientre! ¿Quién soy yo para que venga a visitarme la madre de mi Señor? Apenas escuché tu saludo, el niño saltó de alegría en mi vientre. ¡Feliz tú, que has creído que se cumplirá todo lo que el Señor te ha dicho!».`
+        texto: `Por aquellos días, María se puso en camino y fue de prisa a una ciudad de la región montañosa de Judá. Entró en la casa de Zacarías y saludó a Isabel. En cuanto Isabel oyó el saludo de María, el niño saltó dentro de su vientre, e Isabel quedó llena del Espíritu Santo. Entonces exclamó con voz fuerte: «¡Bendita tú entre todas las mujeres, y bendito el fruto de tu vientre! ¿Quién soy yo para que venga a visitarme la madre de mi Señor? Apenas escuché tu saludo, el niño saltó de alegría en mi vientre. ¡Feliz tú, que has creído que se cumplirá todo lo que el Señor te ha dicho!».
+
+Entonces María dijo: «Mi alma proclama la grandeza del Señor, y mi espíritu se alegra en Dios, mi Salvador, porque se fijó en su humilde servidora. Desde ahora todas las generaciones me llamarán dichosa, porque el Todopoderoso ha hecho grandes cosas por mí. ¡Santo es su nombre! Su misericordia llega de generación en generación a los que lo respetan. Con la fuerza de su brazo dispersó a los que se llenan de orgullo. Derribó a los poderosos de sus tronos y levantó a los humildes. Llenó de bienes a los que tenían hambre y despidió a los ricos con las manos vacías. Ayudó a Israel, su siervo, acordándose de su misericordia, como lo había prometido a nuestros antepasados, a Abraham y a sus descendientes para siempre».
+
+María se quedó con Isabel unos tres meses y después volvió a su casa.`
       },
       reflexion: `Apenas recibe el anuncio del ángel, María no se queda pensando en sí misma: sale de prisa a servir a su parienta Isabel. Basta su saludo para que el niño salte de alegría en el vientre de Isabel y ella quede llena del Espíritu Santo. Es el Espíritu quien le hace reconocer a quién tiene delante.
 
