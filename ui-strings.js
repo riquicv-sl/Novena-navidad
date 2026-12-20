@@ -61,6 +61,8 @@ const UI_STRINGS = {
     silenceText: "Quien lo desee puede compartir en voz alta sus intenciones o peticiones particulares: por la familia, los enfermos, las necesidades del hogar y del mundo. Quien lo prefiera, puede presentarlas a Dios en silencio, en su corazón.",
 
     tagFinal: "Para terminar",
+    gloriaLabel: "Recemos un Gloria:",
+    gloriaText: "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, y por los siglos de los siglos. Amén.",
     reminderEnd: "Para cerrar el día con alegría, cantemos juntos un villancico (por ejemplo, «Los peces en el río» o «Mi burrito sabanero»).",
 
     btnPrev: "Atrás",
@@ -138,6 +140,8 @@ const UI_STRINGS = {
     silenceText: "Quem quiser pode compartilhar em voz alta as suas intenções ou pedidos pessoais: pela família, pelos doentes, pelas necessidades do lar e do mundo. Quem preferir, pode apresentá-las a Deus em silêncio, no coração.",
 
     tagFinal: "Para terminar",
+    gloriaLabel: "Rezemos o Glória ao Pai:",
+    gloriaText: "Glória ao Pai, ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.",
     reminderEnd: "Para encerrar o dia com alegria, cantemos juntos uma canção de Natal (por exemplo, «Noite Feliz» ou «Bate o Sino»).",
 
     btnPrev: "Voltar",
