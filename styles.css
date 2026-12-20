@@ -634,6 +634,11 @@ body {
   padding-left: 1.2rem;
 }
 
+/* Recuadro del Gloria bajo la oración final: separado del texto y del recordatorio */
+.gloria-box {
+  margin: 1.4rem 0 1rem;
+}
+
 /* Respuesta del pueblo, en la línea siguiente al cierre de la lectura */
 .reading-response {
   display: block;
