@@ -231,6 +231,29 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // La oración inicial abre con "Al comenzar esta novena..." solo los primeros días;
+  // desde el día 3 se usa una apertura propia de una novena ya en camino.
+  // Si faltan los datos nuevos, se muestra el texto original sin cambios.
+  function getOracionInicialTexto() {
+    const o = data().oracionInicial;
+    if (
+      state.currentDay >= DIA_NOVENA_EN_CURSO &&
+      o.aperturaInicial && o.aperturaEnCurso &&
+      o.texto.includes(o.aperturaInicial)
+    ) {
+      return o.texto.replace(o.aperturaInicial, o.aperturaEnCurso);
+    }
+    return o.texto;
+  }
+
+  // Resalta el estribillo para guiar la respuesta
+  function highlightChorusCard() {
+    const chorusCard = document.getElementById('gozos-chorus-card');
+    chorusCard.classList.add('highlight-glow');
+    setTimeout(() => chorusCard.classList.remove('highlight-glow'), 1500);
+  }
+
+  // Información del día activo
   // --- PETICIONES DEL DÍA (paso 5) ---
   // Cada petición termina con "Oremos al Señor." y la respuesta de todos.
   // Si el día no trae peticiones (datos antiguos), la lista queda oculta.
@@ -276,29 +299,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // La oración inicial abre con "Al comenzar esta novena..." solo los primeros días;
-  // desde el día 3 se usa una apertura propia de una novena ya en camino.
-  // Si faltan los datos nuevos, se muestra el texto original sin cambios.
-  function getOracionInicialTexto() {
-    const o = data().oracionInicial;
-    if (
-      state.currentDay >= DIA_NOVENA_EN_CURSO &&
-      o.aperturaInicial && o.aperturaEnCurso &&
-      o.texto.includes(o.aperturaInicial)
-    ) {
-      return o.texto.replace(o.aperturaInicial, o.aperturaEnCurso);
-    }
-    return o.texto;
-  }
-
-  // Resalta el estribillo para guiar la respuesta
-  function highlightChorusCard() {
-    const chorusCard = document.getElementById('gozos-chorus-card');
-    chorusCard.classList.add('highlight-glow');
-    setTimeout(() => chorusCard.classList.remove('highlight-glow'), 1500);
-  }
-
-  // Información del día activo
   function renderActiveDay() {
     const dayInfo = data().dias.find(d => d.dia === state.currentDay);
     const dayImages = NOVENA_DATA.dias.find(d => d.dia === state.currentDay);
