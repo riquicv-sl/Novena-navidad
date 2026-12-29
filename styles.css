@@ -695,6 +695,15 @@ body {
   color: var(--color-text-main);
 }
 .oracion-item summary::-webkit-details-marker { display: none; }
+.oracion-textos,
+.oracion-titulo,
+.oracion-subtitulo { display: block; }
+.oracion-subtitulo {
+  margin-top: 0.3rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
 .oracion-item summary::after {
   content: "";
   flex: none;

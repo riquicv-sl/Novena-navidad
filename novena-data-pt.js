@@ -95,6 +95,44 @@ Que nunca esqueçamos que o teu maior presente não foi uma promessa distante, m
 Por Jesus Cristo, nosso Senhor, Deus verdadeiro e homem verdadeiro, que vive e reina pelos séculos dos séculos.
 
 Amém.`
+    },
+    {
+      id: "vispera-ano-nuevo",
+      titulo: "Oração em família para a véspera de Ano-Novo",
+      subtitulo: "Ação de graças pelo ano que termina",
+      texto: `Em nome do Pai, do Filho e do Espírito Santo. Amém.
+
+Pai celeste, Deus eterno e todo-poderoso:
+
+Ao chegar ao fim deste ano, nos reunimos como família diante da tua presença para te dar graças pelo dom da vida, pelo teu amor incondicional e pela tua infinita misericórdia.
+
+Hoje olhamos para trás e reconhecemos que, ao longo destes meses, a tua mão nos acompanhou. Nos dias de alegria foste a nossa fonte de bênção; nos momentos difíceis, o nosso refúgio e fortaleza; e mesmo quando não soubemos reconhecer a tua presença, Tu permaneceste fiel a nós.
+
+Obrigado, Senhor, por cada dia vivido, pelos alimentos que chegaram à nossa mesa, pelo trabalho, pelo lar, pela saúde e pelas oportunidades que nos concedeste. Obrigado pelas pessoas que colocaste no nosso caminho, pelos afetos que nos sustentam e por cada gesto de generosidade que tornou mais leve a nossa caminhada.
+
+Também queremos te agradecer pelas dificuldades, ainda que às vezes tenha sido difícil compreendê-las. Pelas provas que fortaleceram a nossa fé, pelos obstáculos que nos ensinaram a perseverar, pelas perdas que nos lembraram a fragilidade da nossa existência e pelas vezes em que, mesmo nos sentindo fracos, encontramos forças para continuar.
+
+Pedimos perdão, Pai, pelas nossas faltas e omissões; pelas ocasiões em que nos deixamos levar pelo orgulho, pela impaciência ou pelo egoísmo; pelas palavras que puderam ferir e pelas oportunidades de fazer o bem que deixamos passar. Purifica os nossos corações e ajuda-nos a começar o novo ano reconciliados contigo e entre nós.
+
+Senhor, a nossa confiança não está posta na sorte, nos astros nem nas promessas passageiras deste mundo. A nossa esperança está posta em Ti, que és o princípio e o fim de todas as coisas, e em Jesus Cristo, teu Filho amado, que se fez homem para nos mostrar o caminho da salvação e nos abrir as portas da vida eterna.
+
+Nós te encomendamos o ano que começa. Não sabemos que acontecimentos nos esperam, que alegrias receberemos nem que dificuldades teremos de enfrentar, mas sabemos que não caminhamos sozinhos. Acompanha-nos com a tua graça, ilumina as nossas decisões e dá-nos sabedoria para distinguir sempre o bem do mal.
+
+Abençoa a nossa família. Conserva a nossa união, fortalece os nossos laços e ensina-nos a querer bem uns aos outros com paciência, generosidade e sinceridade. Que saibamos estar presentes uns para os outros, compartilhar as nossas bênçãos e nos amparar quando chegarem as dificuldades.
+
+Pedimos especialmente por aqueles que perderam um ente querido, pelos doentes, por quem está sem trabalho, pelas famílias que atravessam momentos de necessidade e por todos os que receberão o novo ano sem companhia nem esperança. Que a tua providência os alcance e que nunca lhes falte o consolo do teu amor.
+
+E quando, daqui a algumas horas, começar um novo ano, permite que o recebamos com um coração agradecido, uma fé renovada e a firme vontade de viver de acordo com o teu Evangelho.
+
+Que cada dia seja uma oportunidade para nos aproximarmos mais de Ti, para amar melhor os nossos irmãos e para dar testemunho da nossa fé com as nossas obras.
+
+Obrigado, Senhor, pelo ano que termina, pelo ano que nos permitiste viver e pelo tempo que, se for a tua vontade, nos concederás. Tudo colocamos em tuas mãos, porque sabemos que a nossa vida encontra em Ti a sua origem, o seu sentido e o seu destino eterno.
+
+Por Jesus Cristo, nosso Senhor, que vive e reina contigo na unidade do Espírito Santo, e é Deus pelos séculos dos séculos.
+
+Amém.
+
+Em nome do Pai, do Filho e do Espírito Santo. Amém.`
     }
   ],
 

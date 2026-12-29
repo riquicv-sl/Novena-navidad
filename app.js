@@ -257,7 +257,19 @@ document.addEventListener('DOMContentLoaded', () => {
       details.open = abiertas.has(o.id);
 
       const summary = document.createElement('summary');
-      summary.textContent = o.titulo;
+      const textos = document.createElement('span');
+      textos.className = 'oracion-textos';
+      const spanTitulo = document.createElement('span');
+      spanTitulo.className = 'oracion-titulo';
+      spanTitulo.textContent = o.titulo;
+      textos.appendChild(spanTitulo);
+      if (o.subtitulo) {
+        const spanSub = document.createElement('span');
+        spanSub.className = 'oracion-subtitulo';
+        spanSub.textContent = o.subtitulo;
+        textos.appendChild(spanSub);
+      }
+      summary.appendChild(textos);
       details.appendChild(summary);
 
       const body = document.createElement('div');
