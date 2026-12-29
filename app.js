@@ -231,6 +231,58 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // --- SECCIÓN DE ORACIONES DE NAVIDAD ---
+  // Se muestra solo si el idioma activo trae oraciones; si no, queda oculta.
+  // Al cambiar de idioma se conservan abiertas las oraciones que la persona estaba leyendo.
+  const oracionesSection = document.getElementById('oraciones');
+  const oracionesList = document.getElementById('oraciones-list');
+  const linkOraciones = document.getElementById('link-oraciones');
+
+  function renderOraciones() {
+    if (!oracionesSection || !oracionesList) return;
+    const oraciones = data().oraciones;
+    const hay = Array.isArray(oraciones) && oraciones.length > 0;
+    oracionesSection.hidden = !hay;
+    if (linkOraciones) linkOraciones.hidden = !hay;
+    if (!hay) return;
+
+    const abiertas = new Set(
+      Array.from(oracionesList.querySelectorAll('details[open]')).map(el => el.dataset.id)
+    );
+    oracionesList.innerHTML = '';
+    oraciones.forEach((o) => {
+      const details = document.createElement('details');
+      details.className = 'oracion-item';
+      details.dataset.id = o.id;
+      details.open = abiertas.has(o.id);
+
+      const summary = document.createElement('summary');
+      summary.textContent = o.titulo;
+      details.appendChild(summary);
+
+      const body = document.createElement('div');
+      body.className = 'oracion-body';
+      o.texto.split(/\n\s*\n/).forEach((parrafo) => {
+        const p = document.createElement('p');
+        p.textContent = parrafo.trim();
+        if (/^(Amén|Amém)\.?$/.test(p.textContent)) p.className = 'oracion-amen';
+        body.appendChild(p);
+      });
+      details.appendChild(body);
+      oracionesList.appendChild(details);
+    });
+  }
+
+  if (linkOraciones) {
+    linkOraciones.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (oracionesSection.hidden) return;
+      oracionesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const primera = oracionesList.querySelector('details');
+      if (primera && !oracionesList.querySelector('details[open]')) primera.open = true;
+    });
+  }
+
   // La oración inicial abre con "Al comenzar esta novena..." solo los primeros días;
   // desde el día 3 se usa una apertura propia de una novena ya en camino.
   // Si faltan los datos nuevos, se muestra el texto original sin cambios.
@@ -375,6 +427,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderActiveDay();
     renderActiveStep({ scroll });
     renderGlobalProgress();
+    renderOraciones();
   }
 
   // --- NAVEGACIÓN Y EVENTOS ---

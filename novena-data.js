@@ -67,6 +67,36 @@ Tú que vives y reinas por los siglos de los siglos. Amén.`,
     ]
   },
 
+  // Oraciones para el tiempo de Navidad (sección aparte, fuera de los 9 días).
+  // Para añadir otra, copia un bloque { id, titulo, texto } al final de la lista.
+  // En texto, los párrafos se separan con una línea en blanco; un párrafo que sea
+  // solo "Amén." se muestra en cursiva.
+  oraciones: [
+    {
+      id: "cena-nochebuena",
+      titulo: "Oración para la cena de Nochebuena",
+      texto: `Padre celestial,
+
+En esta noche santa nos reunimos alrededor de esta mesa con el corazón lleno de gratitud, para celebrar el acontecimiento que cambió para siempre la historia de la humanidad: el nacimiento de tu Hijo, Jesucristo.
+
+Te damos gracias, Señor, porque en tu infinito amor no quisiste permanecer distante de nosotros. No te conformaste con hablarnos a través de tus mensajeros, sino que elegiste venir a nuestro encuentro, hacerte uno de nosotros y compartir nuestra condición humana, con toda su fragilidad, excepto el pecado.
+
+Te damos gracias porque el Verbo se hizo carne y habitó entre nosotros; porque en aquel niño nacido en Belén se manifestó el misterio más grande de tu amor: Dios con nosotros. Un Dios que no vino a ser servido, sino a servir; que no vino a condenar, sino a salvar; que eligió la humildad de un pesebre para mostrarnos la grandeza de su misericordia.
+
+Gracias, Padre, por el regalo de la salvación, por María, que con su generoso sí hizo posible este misterio, y por san José, custodio fiel de la Sagrada Familia.
+
+Que esta cena nos recuerde que la Navidad no es solamente una celebración, sino una invitación a renovar nuestra fe, a vivir con esperanza y a reconocer a Cristo en nuestros hermanos, especialmente en quienes más necesitan de nuestro amor.
+
+Bendice estos alimentos, las manos que los han preparado y a todos los que hoy compartimos esta mesa. Acuérdate también de quienes están solos, de quienes sufren, de quienes han perdido la esperanza y de aquellos que no tienen un hogar donde celebrar esta noche.
+
+Que nunca olvidemos que tu mayor regalo no fue una promesa lejana, sino tu propia presencia entre nosotros.
+
+Por Jesucristo, nuestro Señor, Dios verdadero y hombre verdadero, que vive y reina por los siglos de los siglos.
+
+Amén.`
+    }
+  ],
+
   dias: [
     {
       dia: 1,

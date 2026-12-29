@@ -82,6 +82,10 @@ const UI_STRINGS = {
     alertNextDay: (d) => `¡Felicidades! Terminaste el Día ${d}. Pasamos al Día ${d + 1}.`,
     alertEnd: "¡Completaste el último día de la Novena de Navidad! Que el Niño Jesús llene de paz y bendiciones tu vida y tu hogar.",
 
+    oracionesLink: "Oraciones de Navidad",
+    oracionesTag: "Para rezar en familia",
+    oracionesTitulo: "Oraciones de Navidad",
+    oracionesIntro: "Oraciones para acompañar estos días, en la mesa y en el hogar. Toca una para leerla.",
     footerMain: "Novena de Navidad © 2026. Diseñada para unir familias en Cristo.",
     footerCreds: "Lecturas bíblicas en paráfrasis de lenguaje sencillo. Para el texto exacto, consulta la Biblia Latinoamericana o la Biblia de Jerusalén."
   },
@@ -161,6 +165,10 @@ const UI_STRINGS = {
     alertNextDay: (d) => `Parabéns! Você concluiu o Dia ${d}. Vamos para o Dia ${d + 1}.`,
     alertEnd: "Você concluiu o último dia da Novena de Natal! Que o Menino Jesus encha de paz e de bênçãos a sua vida e o seu lar.",
 
+    oracionesLink: "Orações de Natal",
+    oracionesTag: "Para rezar em família",
+    oracionesTitulo: "Orações de Natal",
+    oracionesIntro: "Orações para acompanhar estes dias, à mesa e em casa. Toque em uma para lê-la.",
     footerMain: "Novena de Natal © 2026. Feita para unir famílias em Cristo.",
     footerCreds: "Leituras bíblicas em paráfrase de linguagem simples. Para o texto exato, consulte a Bíblia da CNBB, a Bíblia de Jerusalém ou a Bíblia Ave-Maria."
   }

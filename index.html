@@ -34,6 +34,10 @@
       <div class="header-titles">
         <h1 data-i18n="appTitle">Novena de Navidad</h1>
         <p class="subtitle" data-i18n="subtitle">Palabra de Dios y Oración</p>
+        <!-- Acceso a la sección de oraciones; app.js lo muestra solo si hay oraciones cargadas -->
+        <a href="#oraciones" class="header-link" id="link-oraciones" hidden>
+          <i class="fa-solid fa-hands-praying"></i> <span data-i18n="oracionesLink">Oraciones de Navidad</span>
+        </a>
       </div>
 
       <!-- Accessibility & Settings Panel -->
@@ -294,6 +298,16 @@
       <button id="btn-reset-progress" class="reset-btn" aria-label="Reiniciar el progreso de la novena" data-i18n-aria="ariaReset">
         <i class="fa-solid fa-rotate-left"></i> <span data-i18n="btnReset">Reiniciar novena</span>
       </button>
+    </section>
+
+    <!-- Oraciones de Navidad (fuera de los 9 días); se llena desde novena-data*.js -->
+    <section class="oraciones-card" id="oraciones" aria-labelledby="oraciones-title" hidden>
+      <div class="card-section-header">
+        <span class="section-tag"><i class="fa-solid fa-hands-praying"></i> <span data-i18n="oracionesTag">Para rezar en familia</span></span>
+        <h3 id="oraciones-title" data-i18n="oracionesTitulo">Oraciones de Navidad</h3>
+      </div>
+      <p class="oraciones-intro" data-i18n="oracionesIntro">Oraciones para acompañar estos días, en la mesa y en el hogar. Toca una para leerla.</p>
+      <div class="oraciones-list" id="oraciones-list"></div>
     </section>
   </main>
 

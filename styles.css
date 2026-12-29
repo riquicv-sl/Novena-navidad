@@ -634,6 +634,95 @@ body {
   padding-left: 1.2rem;
 }
 
+/* Enlace del encabezado hacia las oraciones de Navidad */
+.header-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-accent-gold);
+  text-decoration: none;
+  background: var(--color-btn-sec-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: 999px;
+  transition: all var(--transition-speed);
+}
+.header-link[hidden] { display: none; }
+.header-link:hover,
+.header-link:focus-visible {
+  background: var(--color-btn-sec-hover);
+  border-color: var(--color-card-border-active);
+}
+
+/* Sección de oraciones de Navidad (tarjeta aparte, bajo la novena) */
+.oraciones-card {
+  max-width: 800px;
+  margin: 1.5rem auto;
+  padding: 1.4rem;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px var(--color-box-shadow);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.oraciones-card[hidden] { display: none; }
+.oraciones-intro {
+  margin: 0.6rem 0 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+.oracion-item {
+  background: rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-card-border);
+  border-radius: 12px;
+  margin-top: 0.8rem;
+}
+.oracion-item[open] { border-color: var(--color-card-border-active); }
+.oracion-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  color: var(--color-text-main);
+}
+.oracion-item summary::-webkit-details-marker { display: none; }
+.oracion-item summary::after {
+  content: "";
+  flex: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid var(--color-accent-gold);
+  border-bottom: 2px solid var(--color-accent-gold);
+  transform: rotate(45deg);
+  transition: transform var(--transition-speed);
+}
+.oracion-item[open] summary::after { transform: rotate(-135deg); }
+.oracion-item summary:focus-visible {
+  outline: 2px solid var(--color-accent-gold);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+.oracion-body {
+  padding: 0 1.2rem 1.2rem;
+  font-family: var(--font-reading);
+  font-size: calc(1.1rem * var(--font-scale));
+  line-height: 1.7;
+  color: var(--color-text-main);
+  text-align: justify;
+}
+.oracion-body p { margin: 0 0 1em; }
+.oracion-body p:last-child { margin-bottom: 0; }
+.oracion-body .oracion-amen { font-style: italic; }
+
 /* Recuadro del Gloria bajo la oración final: separado del texto y del recordatorio */
 .gloria-box {
   margin: 1.4rem 0 1rem;
@@ -1172,7 +1261,7 @@ button:focus-visible,
 /* En pantallas angostas, el texto justificado deja huecos grandes entre palabras:
    se alinea a la izquierda para facilitar la lectura. */
 @media (max-width: 599px) {
-  .prayer-text, .reflection-text, .bible-reading, .peticion-box {
+  .prayer-text, .reflection-text, .bible-reading, .peticion-box, .oracion-body {
     text-align: left;
     hyphens: auto;
   }

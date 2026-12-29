@@ -68,6 +68,36 @@ Tu que vives e reinas pelos séculos dos séculos. Amém.`,
     ]
   },
 
+  // Orações para o tempo do Natal (seção à parte, fora dos 9 dias).
+  // Para acrescentar outra, copie um bloco { id, titulo, texto } no fim da lista.
+  // No texto, os parágrafos se separam com uma linha em branco; um parágrafo que
+  // seja só "Amém." aparece em itálico.
+  oraciones: [
+    {
+      id: "cena-nochebuena",
+      titulo: "Oração para a ceia da Noite de Natal",
+      texto: `Pai celeste,
+
+Nesta noite santa nos reunimos em torno desta mesa, com o coração cheio de gratidão, para celebrar o acontecimento que mudou para sempre a história da humanidade: o nascimento do teu Filho, Jesus Cristo.
+
+Nós te agradecemos, Senhor, porque, no teu infinito amor, não quiseste permanecer distante de nós. Não te contentaste em falar-nos por meio dos teus mensageiros, mas escolheste vir ao nosso encontro, fazer-te um de nós e partilhar a nossa condição humana, com toda a sua fragilidade, exceto o pecado.
+
+Nós te agradecemos porque o Verbo se fez carne e habitou entre nós; porque naquele menino nascido em Belém se manifestou o maior mistério do teu amor: Deus conosco. Um Deus que não veio para ser servido, mas para servir; que não veio para condenar, mas para salvar; que escolheu a humildade de uma manjedoura para nos mostrar a grandeza da sua misericórdia.
+
+Obrigado, Pai, pelo dom da salvação, por Maria, que com o seu generoso sim tornou possível este mistério, e por São José, guardião fiel da Sagrada Família.
+
+Que esta ceia nos lembre que o Natal não é apenas uma celebração, mas um convite a renovar a nossa fé, a viver com esperança e a reconhecer Cristo nos nossos irmãos, especialmente naqueles que mais precisam do nosso amor.
+
+Abençoa estes alimentos, as mãos que os prepararam e todos nós que hoje compartilhamos esta mesa. Lembra-te também dos que estão sozinhos, dos que sofrem, dos que perderam a esperança e daqueles que não têm um lar onde celebrar esta noite.
+
+Que nunca esqueçamos que o teu maior presente não foi uma promessa distante, mas a tua própria presença entre nós.
+
+Por Jesus Cristo, nosso Senhor, Deus verdadeiro e homem verdadeiro, que vive e reina pelos séculos dos séculos.
+
+Amém.`
+    }
+  ],
+
   dias: [
     {
       dia: 1,
