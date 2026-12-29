@@ -85,7 +85,12 @@ Porque nos ha nacido un niño, se nos ha dado un hijo. Sobre sus hombros llevar�
       reflexion: `Isaías habló en un tiempo muy duro para su pueblo: había guerra, miedo y destierro. En medio de esa oscuridad, Dios no les dio una idea bonita, sino una promesa concreta: va a nacer un niño, y ese niño traerá la paz (Isaías 9,5).
 
 Dios pudo salvarnos de muchas maneras, pero eligió entrar en nuestra historia. Preparó un pueblo, una familia y un camino, y contó con personas de carne y hueso. La salvación es un regalo que viene totalmente de Él, pero es un regalo que nos busca, nos cambia por dentro y nos invita a responder. En este primer día pidámosle al Señor un corazón dispuesto, para ser pequeñas luces en medio de las sombras de nuestro mundo.`,
-      peticion: "Señor, enciende en nuestros corazones la llama de la esperanza y ayúdanos a construir la paz en nuestras familias."
+      peticion: "Señor, enciende en nuestros corazones la llama de la esperanza y ayúdanos a construir la paz en nuestras familias.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por la Iglesia y por el Papa, para que anuncien con alegría la esperanza que nace en Belén.",
+        "Por los pobres y por quienes pasan necesidad, para que nunca les falten el pan, el abrigo y la cercanía de sus hermanos."
+      ]
     },
     {
       dia: 2,
@@ -111,7 +116,12 @@ El ángel no llama a María por su nombre, sino con un título: «llena de graci
 María responde: «Hágase en mí según tu palabra» (Lucas 1,38). Este sí, que la tradición llama Fiat, no es resignación ni pasividad. Es un acto libre de fe y de amor, y de él depende que el Hijo de Dios tome nuestra carne. Por eso los primeros cristianos, como San Ireneo de Lyon, llamaron a María la nueva Eva: lo que Eva había atado con su desobediencia, María lo desató con su fe.
 
 María es la primera discípula y el modelo perfecto de la fe. En ella vemos que la gracia de Dios no anula nuestra libertad, sino que la lleva a su plenitud. Cuando nosotros también le decimos sí a Dios, Jesús puede nacer en nuestra vida y llegar a los demás a través de nosotros.`,
-      peticion: "Señor, que a ejemplo de María sepamos escuchar tu voz y responder a tus llamados con un sí generoso y alegre."
+      peticion: "Señor, que a ejemplo de María sepamos escuchar tu voz y responder a tus llamados con un sí generoso y alegre.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por las mujeres que esperan un hijo, para que lo reciban con alegría, con salud y con confianza en Dios.",
+        "Por los enfermos y por quienes los cuidan, para que encuentren alivio, fortaleza y consuelo."
+      ]
     },
     {
       dia: 3,
@@ -135,7 +145,12 @@ San Lucas cuenta esta escena con detalles que recuerdan una historia del Antiguo
 Isabel la llama «la madre de mi Señor» (Lucas 1,43). En la Biblia, «Señor» es el nombre que se usa para Dios mismo. Por eso el Concilio de Éfeso, en el año 431, proclamó a María Theotokos, Madre de Dios. Este título no habla solo de ella, sino sobre todo de quién es Jesús: verdadero Dios desde el primer instante.
 
 María responde con el Magníficat, y en él anuncia que todas las generaciones la llamarán dichosa (Lucas 1,48). Cuando honramos a María, no añadimos algo ajeno a la Biblia: cumplimos lo que la misma Escritura anunció. Y ella nos muestra el sentido de ese honor, porque proclama la grandeza del Señor y se alegra en Dios, su Salvador (Lucas 1,46-47). Como la luna, que no tiene luz propia sino que refleja la del sol, María siempre nos lleva a su Hijo.`,
-      peticion: "Señor, danos un corazón servicial y atento a las necesidades de los demás, para llevar tu presencia y tu alegría a quienes nos rodean."
+      peticion: "Señor, danos un corazón servicial y atento a las necesidades de los demás, para llevar tu presencia y tu alegría a quienes nos rodean.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por las personas que se sienten solas, tristes o sin esperanza, para que alguien llegue a visitarlas y descubran que Dios está cerca.",
+        "Por nuestros abuelitos y ancianos, para que sean cuidados, escuchados y queridos en sus familias."
+      ]
     },
     {
       dia: 4,
@@ -159,7 +174,12 @@ Cuando José despertó, hizo lo que el ángel del Señor le había mandado y rec
 Ante algo que no lograba entender, José decidió actuar con bondad: no quería exponer a María a la vergüenza pública. Cuando Dios le muestra su plan en sueños, José no discute ni pide pruebas. Simplemente hace lo que el ángel le ha mandado. Recibe a María en su casa, le pone a Jesús su nombre, le da un lugar en la familia de David y se dedica a cuidarlos.
 
 José nos recuerda que la fe no se demuestra solo con palabras bonitas, sino con la fidelidad de cada día: el trabajo honrado, la paciencia y el cuidado amoroso de las personas que Dios pone en nuestras manos.`,
-      peticion: "Señor, te pedimos por los padres de familia y por todos los que cuidan de otros, para que actúen siempre con justicia, ternura y fidelidad."
+      peticion: "Señor, te pedimos por los padres de familia y por todos los que cuidan de otros, para que actúen siempre con justicia, ternura y fidelidad.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por los trabajadores y por quienes no tienen empleo, para que puedan sostener con dignidad a sus familias.",
+        "Por los niños que sufren abandono o violencia, para que encuentren un hogar donde ser amados y protegidos."
+      ]
     },
     {
       dia: 5,
@@ -177,7 +197,12 @@ José nos recuerda que la fe no se demuestra solo con palabras bonitas, sino con
 Dios no actúa por encima de nuestra historia, sino dentro de ella: se vale de cosas sencillas, de personas y de situaciones ordinarias para hacernos llegar su amor. María y José cumplen lo que se les pide y emprenden un viaje largo y cansado, cuando ella está a punto de dar a luz. No reclaman privilegios. Caminan con paciencia, confiando en que Dios va con ellos aunque el camino sea incómodo.
 
 Su ejemplo nos invita a descubrir a Dios también en las dificultades, en las obligaciones de cada día y en lo que no podemos controlar.`,
-      peticion: "Señor, ayúdanos a confiar en tu cuidado amoroso y a reconocer tu mano en lo que vivimos cada día, en nuestra familia y en nuestra sociedad."
+      peticion: "Señor, ayúdanos a confiar en tu cuidado amoroso y a reconocer tu mano en lo que vivimos cada día, en nuestra familia y en nuestra sociedad.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por los migrantes y refugiados, para que en su camino encuentren puertas abiertas y manos amigas.",
+        "Por quienes viajan estos días y por los que están lejos de sus seres queridos, para que lleguen con bien y puedan reencontrarse."
+      ]
     },
     {
       dia: 6,
@@ -195,7 +220,12 @@ Su ejemplo nos invita a descubrir a Dios también en las dificultades, en las ob
 Más tarde, Jesús mismo nos dirá que todo lo que hacemos por el más pequeño de nuestros hermanos, lo hacemos por Él (Mateo 25,40). Cristo sigue buscando posada en el pobre, en el migrante, en el enfermo y en quien está solo. Cuando les cerramos la puerta a ellos, se la cerramos a Él.
 
 Aprovechemos esta novena para revisar nuestro corazón: ¿está tan lleno de ocupaciones, de orgullo o de cosas que ya no queda espacio para Jesús? ¿O tenemos un lugar preparado para recibirlo en su Palabra y en los demás?`,
-      peticion: "Señor, danos un corazón acogedor y generoso, para recibirte a Ti abriendo nuestras puertas a quienes sufren soledad o necesidad."
+      peticion: "Señor, danos un corazón acogedor y generoso, para recibirte a Ti abriendo nuestras puertas a quienes sufren soledad o necesidad.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por quienes no tienen casa ni un lugar donde abrigarse, para que encuentren techo, acogida y dignidad.",
+        "Por las personas que se sienten rechazadas o dejadas de lado, para que encuentren en nosotros una puerta abierta."
+      ]
     },
     {
       dia: 7,
@@ -215,7 +245,12 @@ En ese momento apareció junto al ángel una gran multitud de ángeles del cielo
 Los ángeles cantan gloria a Dios en el cielo y anuncian paz en la tierra para los hombres que Él ama (Lucas 2,14). Es el mismo canto con el que comienza el Gloria de la Misa. Las traducciones católicas lo dicen de distintas maneras: los hombres en quienes Dios se complace, o la hora de su gracia. Pero todas apuntan a lo mismo, porque el texto original habla de la bondad de Dios hacia nosotros: la paz que se anuncia no depende de que primero seamos buenos, sino de que Dios nos ama primero.
 
 Esa paz no es solo que se acaben las peleas o tener un rato de tranquilidad. Es el shalom de la Biblia: estar reconciliados con Dios, con nosotros mismos, con los demás y con toda la creación. Es un regalo gratuito, pero hay que recibirlo: abrir el corazón y dejar que el amor de Dios cambie nuestra manera de vivir. Contemplemos hoy el pesebre y dejemos que nos llene esa alegría profunda que nadie nos puede quitar.`,
-      peticion: "Señor, derrama tu paz sobre los pueblos que viven en guerra y devuelve la armonía y el amor a cada uno de nuestros hogares."
+      peticion: "Señor, derrama tu paz sobre los pueblos que viven en guerra y devuelve la armonía y el amor a cada uno de nuestros hogares.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por nuestros gobernantes y por todos los que tienen autoridad, para que busquen siempre la justicia y el bien de todos.",
+        "Por los jóvenes, para que encuentren en Jesús el sentido de su vida y la alegría de seguir sus pasos."
+      ]
     },
     {
       dia: 8,
@@ -237,7 +272,12 @@ Después, los pastores se fueron alabando a Dios y dándole gloria por todo lo q
 El Evangelio nos regala también un detalle precioso sobre la Virgen: María conservaba todo esto y lo meditaba en su corazón (Lucas 2,19). Ella no olvida lo que Dios ha hecho; lo guarda, lo piensa y lo comparte. Así vive la Tradición de la Iglesia: no como un conjunto de costumbres repetidas, sino como la memoria viva de la fe, que se medita y se transmite de generación en generación con la ayuda del Espíritu Santo.
 
 María nos enseña a hacer silencio, a leer la Palabra con calma y a descubrir lo que Dios nos quiere decir en lo que vivimos cada día, para que su Palabra eche raíces en nuestro corazón.`,
-      peticion: "Señor, enséñanos a hacer silencio para meditar tu Palabra y a descubrir tus maravillas en las cosas sencillas de cada día."
+      peticion: "Señor, enséñanos a hacer silencio para meditar tu Palabra y a descubrir tus maravillas en las cosas sencillas de cada día.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por la paz del mundo, para que callen las armas y los pueblos aprendan a vivir como hermanos.",
+        "Por las víctimas de la violencia y de las catástrofes, y por quienes lloran a un ser querido, para que encuentren consuelo y esperanza."
+      ]
     },
     {
       dia: 9,
@@ -261,7 +301,12 @@ Y la Palabra se hizo carne y puso su morada entre nosotros. Hemos visto su glori
 Dios no se conformó con hablarnos desde lejos: se hizo uno de nosotros. San Atanasio, uno de los grandes Padres de la Iglesia, lo explicaba así: el Hijo de Dios se hizo hombre para que nosotros pudiéramos participar de la vida de Dios (Sobre la Encarnación, 54). Es lo que enseña también la Escritura cuando dice que estamos llamados a participar de la naturaleza divina (2 Pedro 1,4).
 
 La salvación, entonces, no es solo un perdón que viene de fuera: es una vida nueva que Dios pone dentro de nosotros. A todos los que reciben a Jesús y creen en Él, Dios les da la capacidad de ser sus hijos (Juan 1,12). Celebrar la Navidad es celebrar que nuestra humanidad ha sido levantada y llena de dignidad, y que podemos vivir como hijos de Dios, con una fe que se convierte en amor concreto.`,
-      peticion: "Gracias, Jesús, por hacerte uno de nosotros. Reina en nuestros corazones y ayúdanos a vivir siempre como verdaderos hijos del Padre."
+      peticion: "Gracias, Jesús, por hacerte uno de nosotros. Reina en nuestros corazones y ayúdanos a vivir siempre como verdaderos hijos del Padre.",
+      // Dos peticiones breves; la app añade "Oremos al Señor" y la respuesta de todos
+      peticiones: [
+        "Por nuestras familias, para que la unión, el perdón y el amor reinen siempre en nuestros hogares.",
+        "Por todos los que hemos rezado esta novena, para que Jesús nazca de verdad en nuestros corazones y permanezca con nosotros todo el año."
+      ]
     }
   ]
 };
