@@ -731,6 +731,7 @@ body {
 .oracion-body p { margin: 0 0 1em; }
 .oracion-body p:last-child { margin-bottom: 0; }
 .oracion-body .oracion-amen { font-style: italic; }
+.oracion-body strong { font-weight: 600; }
 
 /* Recuadro del Gloria bajo la oración final: separado del texto y del recordatorio */
 .gloria-box {

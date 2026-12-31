@@ -276,8 +276,22 @@ document.addEventListener('DOMContentLoaded', () => {
       body.className = 'oracion-body';
       o.texto.split(/\n\s*\n/).forEach((parrafo) => {
         const p = document.createElement('p');
-        p.textContent = parrafo.trim();
-        if (/^(Amén|Amém)\.?$/.test(p.textContent)) p.className = 'oracion-amen';
+        const raw = parrafo.trim();
+        if (/^(Amén|Amém)\.?$/.test(raw)) {
+          p.textContent = raw;
+          p.className = 'oracion-amen';
+        } else {
+          // **texto** se muestra en negrita; el resto, como texto normal (sin HTML)
+          raw.split(/(\*\*[^*]+\*\*)/).forEach((parte) => {
+            if (/^\*\*[^*]+\*\*$/.test(parte)) {
+              const strong = document.createElement('strong');
+              strong.textContent = parte.slice(2, -2);
+              p.appendChild(strong);
+            } else if (parte) {
+              p.appendChild(document.createTextNode(parte));
+            }
+          });
+        }
         body.appendChild(p);
       });
       details.appendChild(body);

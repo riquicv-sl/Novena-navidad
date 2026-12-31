@@ -70,7 +70,8 @@ Tú que vives y reinas por los siglos de los siglos. Amén.`,
   // Oraciones para el tiempo de Navidad (sección aparte, fuera de los 9 días).
   // Para añadir otra, copia un bloque { id, titulo, texto } al final de la lista.
   // En texto, los párrafos se separan con una línea en blanco; un párrafo que sea
-  // solo "Amén." se muestra en cursiva.
+  // solo "Amén." se muestra en cursiva, y lo que vaya entre **dobles asteriscos**
+  // se muestra en negrita. Un subtítulo es opcional.
   oraciones: [
     {
       id: "cena-nochebuena",
@@ -132,6 +133,56 @@ Por Jesucristo, nuestro Señor, que vive y reina contigo en la unidad del Espír
 Amén.
 
 En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.`
+    },
+    {
+      id: "primer-dia-ano",
+      titulo: "Oración familiar para el primer día del año",
+      subtitulo: "Pidiendo la bendición de Dios y la gracia de cumplir su voluntad",
+      texto: `**En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.**
+
+**Padre celestial, Dios nuestro y Señor de nuestra vida:**
+
+En este primer día del año nos presentamos ante Ti como familia, con humildad y confianza, para poner en tus manos nuestro camino, nuestros proyectos, nuestras preocupaciones y todo aquello que habremos de vivir durante los próximos meses.
+
+Antes de pedirte cualquier cosa, queremos darte gracias por el don de un nuevo año, por la oportunidad de comenzar nuevamente y, sobre todo, por tu presencia constante en nuestras vidas. Gracias porque tu amor nos sostiene, tu misericordia nos renueva y tu providencia nunca nos abandona.
+
+Señor, hoy queremos pedirte, por encima de todas las cosas, que nos concedas la gracia de conocer, aceptar y cumplir tu santa voluntad.
+
+Que nuestros deseos no estén por encima de tus designios, que nuestras decisiones no se aparten de tus enseñanzas y que nuestros proyectos estén siempre orientados hacia el bien. Danos sabiduría para reconocer el camino correcto, fortaleza para seguirlo incluso cuando resulte difícil y humildad para aceptar aquello que no podemos cambiar.
+
+Que no busquemos solamente que se haga nuestra voluntad, sino que aprendamos a decir, como nos enseñó tu Hijo Jesucristo: «Hágase tu voluntad, así en la tierra como en el cielo».
+
+**Padre bueno, te pedimos especialmente por la salud y el bienestar de todos los miembros de nuestra familia.**
+
+Cuida nuestros cuerpos, líbranos de enfermedades y peligros, fortalece a quienes padecen alguna dolencia y concede a cada uno la salud que necesita. Protege nuestra integridad física y danos la prudencia necesaria para cuidar de nuestra vida, que es un regalo tuyo.
+
+Cuida también nuestra mente y nuestras emociones. Líbranos de la angustia, del temor, del desánimo y de toda inquietud que nos robe la paz. Concédenos serenidad ante las dificultades, equilibrio en nuestras decisiones y fortaleza para afrontar las responsabilidades de cada día.
+
+Pero, sobre todo, Señor, cuida nuestra salud espiritual. No permitas que nos alejemos de Ti ni que las preocupaciones materiales nos hagan olvidar lo verdaderamente importante. Aumenta nuestra fe, fortalece nuestra esperanza y haz crecer la caridad en nuestros corazones. Ayúdanos a perseverar en la oración, a vivir conforme al Evangelio y a mantenernos fieles a nuestra Iglesia.
+
+Bendice nuestro hogar y conserva la unión de nuestra familia. Enséñanos a tratarnos siempre con amor y respeto, a comprendernos en nuestras diferencias, a perdonarnos cuando nos equivoquemos y a acompañarnos tanto en los momentos de alegría como en los de sufrimiento.
+
+Te pedimos que cada uno de nosotros encuentre en esta familia un refugio de amor, comprensión y apoyo. Que nunca falten el pan en nuestra mesa, el trabajo digno, la esperanza en nuestros corazones ni tu bendición sobre nuestro hogar.
+
+Señor Jesús, Hijo de Dios vivo, que por amor a nosotros te hiciste hombre y aceptaste la voluntad del Padre hasta entregar tu vida en la cruz, enséñanos a confiar en Dios con la misma fidelidad. Que tu ejemplo ilumine nuestros pasos y que tu gracia nos acompañe durante todo este año.
+
+Virgen María, Madre de Dios y madre nuestra, intercede por nuestra familia. Así como acompañaste a Jesús desde su nacimiento y permaneciste fiel junto a Él hasta la cruz, acompáñanos también en nuestro caminar. Enséñanos a confiar, a servir y a aceptar con amor la voluntad de Dios.
+
+San José, protector de la Sagrada Familia, custodia nuestro hogar, nuestro trabajo y a todos aquellos que amamos.
+
+**Padre celestial, no sabemos qué nos deparará este año, pero sabemos en cuyas manos estamos.** Por eso, no te pedimos una vida sin dificultades, sino la gracia de no perder nunca la fe; no te pedimos que todo suceda según nuestros deseos, sino que sepamos descubrir tu voluntad en cada circunstancia; no te pedimos solamente bienestar para nosotros, sino un corazón generoso que también sepa procurar el bien de los demás.
+
+Que al terminar este año podamos mirar hacia atrás y reconocer que hemos crecido en la fe, en el amor y en la virtud; que hemos sabido aprovechar los dones recibidos y que, a pesar de nuestras debilidades, hemos procurado vivir como verdaderos hijos tuyos.
+
+Todo lo ponemos en tus manos, Señor: nuestra familia, nuestra salud, nuestro trabajo, nuestros proyectos, nuestras alegrías y nuestras preocupaciones.
+
+Que tu bendición nos acompañe hoy y siempre, y que nunca nos falte la gracia de vivir en tu amor.
+
+Te lo pedimos por Jesucristo, nuestro Señor, que vive y reina contigo en la unidad del Espíritu Santo, y es Dios por los siglos de los siglos.
+
+**Amén.**
+
+**En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.**`
     }
   ],
 

@@ -71,7 +71,8 @@ Tu que vives e reinas pelos séculos dos séculos. Amém.`,
   // Orações para o tempo do Natal (seção à parte, fora dos 9 dias).
   // Para acrescentar outra, copie um bloco { id, titulo, texto } no fim da lista.
   // No texto, os parágrafos se separam com uma linha em branco; um parágrafo que
-  // seja só "Amém." aparece em itálico.
+  // seja só "Amém." aparece em itálico, e o que estiver entre **asteriscos duplos**
+  // aparece em negrito. O subtítulo é opcional.
   oraciones: [
     {
       id: "cena-nochebuena",
@@ -133,6 +134,56 @@ Por Jesus Cristo, nosso Senhor, que vive e reina contigo na unidade do Espírito
 Amém.
 
 Em nome do Pai, do Filho e do Espírito Santo. Amém.`
+    },
+    {
+      id: "primer-dia-ano",
+      titulo: "Oração em família para o primeiro dia do ano",
+      subtitulo: "Pedindo a bênção de Deus e a graça de cumprir a sua vontade",
+      texto: `**Em nome do Pai, do Filho e do Espírito Santo. Amém.**
+
+**Pai celeste, Deus nosso e Senhor da nossa vida:**
+
+Neste primeiro dia do ano nos apresentamos diante de Ti como família, com humildade e confiança, para colocar em tuas mãos o nosso caminho, os nossos projetos, as nossas preocupações e tudo o que haveremos de viver durante os próximos meses.
+
+Antes de te pedir qualquer coisa, queremos te agradecer pelo dom de um novo ano, pela oportunidade de recomeçar e, sobretudo, pela tua presença constante em nossas vidas. Obrigado, porque o teu amor nos sustenta, a tua misericórdia nos renova e a tua providência nunca nos abandona.
+
+Senhor, hoje queremos te pedir, acima de todas as coisas, que nos concedas a graça de conhecer, aceitar e cumprir a tua santa vontade.
+
+Que os nossos desejos não estejam acima dos teus desígnios, que as nossas decisões não se afastem dos teus ensinamentos e que os nossos projetos estejam sempre voltados para o bem. Dá-nos sabedoria para reconhecer o caminho certo, fortaleza para segui-lo mesmo quando for difícil e humildade para aceitar aquilo que não podemos mudar.
+
+Que não busquemos somente que se faça a nossa vontade, mas que aprendamos a dizer, como nos ensinou o teu Filho Jesus Cristo: «Seja feita a tua vontade, assim na terra como no céu».
+
+**Pai bom, nós te pedimos especialmente pela saúde e pelo bem-estar de todos os membros da nossa família.**
+
+Cuida dos nossos corpos, livra-nos de doenças e perigos, fortalece os que sofrem alguma enfermidade e concede a cada um a saúde de que precisa. Protege a nossa integridade física e dá-nos a prudência necessária para cuidar da nossa vida, que é um presente teu.
+
+Cuida também da nossa mente e das nossas emoções. Livra-nos da angústia, do medo, do desânimo e de toda inquietação que nos roube a paz. Concede-nos serenidade diante das dificuldades, equilíbrio em nossas decisões e fortaleza para enfrentar as responsabilidades de cada dia.
+
+Mas, sobretudo, Senhor, cuida da nossa saúde espiritual. Não permitas que nos afastemos de Ti nem que as preocupações materiais nos façam esquecer o que é verdadeiramente importante. Aumenta a nossa fé, fortalece a nossa esperança e faz crescer a caridade em nossos corações. Ajuda-nos a perseverar na oração, a viver de acordo com o Evangelho e a permanecer fiéis à nossa Igreja.
+
+Abençoa o nosso lar e conserva a união da nossa família. Ensina-nos a nos tratar sempre com amor e respeito, a nos compreender em nossas diferenças, a nos perdoar quando errarmos e a nos acompanhar tanto nos momentos de alegria como nos de sofrimento.
+
+Nós te pedimos que cada um de nós encontre nesta família um refúgio de amor, compreensão e apoio. Que nunca faltem o pão em nossa mesa, o trabalho digno, a esperança em nossos corações nem a tua bênção sobre o nosso lar.
+
+Senhor Jesus, Filho do Deus vivo, que por amor a nós te fizeste homem e aceitaste a vontade do Pai até entregar a tua vida na cruz, ensina-nos a confiar em Deus com a mesma fidelidade. Que o teu exemplo ilumine os nossos passos e que a tua graça nos acompanhe durante todo este ano.
+
+Virgem Maria, Mãe de Deus e nossa mãe, intercede por nossa família. Assim como acompanhaste Jesus desde o seu nascimento e permaneceste fiel junto dele até a cruz, acompanha-nos também em nossa caminhada. Ensina-nos a confiar, a servir e a aceitar com amor a vontade de Deus.
+
+São José, protetor da Sagrada Família, guarda o nosso lar, o nosso trabalho e todos aqueles que amamos.
+
+**Pai celeste, não sabemos o que este ano nos reserva, mas sabemos em cujas mãos estamos.** Por isso, não te pedimos uma vida sem dificuldades, mas a graça de nunca perder a fé; não te pedimos que tudo aconteça segundo os nossos desejos, mas que saibamos descobrir a tua vontade em cada circunstância; não te pedimos somente bem-estar para nós, mas um coração generoso que também saiba procurar o bem dos outros.
+
+Que, ao terminar este ano, possamos olhar para trás e reconhecer que crescemos na fé, no amor e na virtude; que soubemos aproveitar os dons recebidos e que, apesar das nossas fraquezas, procuramos viver como verdadeiros filhos teus.
+
+Tudo colocamos em tuas mãos, Senhor: a nossa família, a nossa saúde, o nosso trabalho, os nossos projetos, as nossas alegrias e as nossas preocupações.
+
+Que a tua bênção nos acompanhe hoje e sempre, e que nunca nos falte a graça de viver no teu amor.
+
+Nós te pedimos por Jesus Cristo, nosso Senhor, que vive e reina contigo na unidade do Espírito Santo, e é Deus pelos séculos dos séculos.
+
+**Amém.**
+
+**Em nome do Pai, do Filho e do Espírito Santo. Amém.**`
     }
   ],
 
