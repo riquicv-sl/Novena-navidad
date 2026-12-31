@@ -105,29 +105,21 @@ Amém.`
 
 Pai celeste, Deus eterno e todo-poderoso:
 
-Ao chegar ao fim deste ano, nos reunimos como família diante da tua presença para te dar graças pelo dom da vida, pelo teu amor incondicional e pela tua infinita misericórdia.
+Ao chegar ao fim deste ano, nos reunimos como família diante da tua presença para te dar graças pelo dom da vida, pelo teu amor e pela tua infinita misericórdia.
 
-Hoje olhamos para trás e reconhecemos que, ao longo destes meses, a tua mão nos acompanhou. Nos dias de alegria foste a nossa fonte de bênção; nos momentos difíceis, o nosso refúgio e fortaleza; e mesmo quando não soubemos reconhecer a tua presença, Tu permaneceste fiel a nós.
+Hoje olhamos para trás e reconhecemos que a tua mão nos acompanhou: na alegria, fonte de bênção; na dificuldade, refúgio e fortaleza; e mesmo quando não soubemos te reconhecer, Tu permaneceste fiel.
 
-Obrigado, Senhor, por cada dia vivido, pelos alimentos que chegaram à nossa mesa, pelo trabalho, pelo lar, pela saúde e pelas oportunidades que nos concedeste. Obrigado pelas pessoas que colocaste no nosso caminho, pelos afetos que nos sustentam e por cada gesto de generosidade que tornou mais leve a nossa caminhada.
+Obrigado, Senhor, por cada dia vivido, pelo pão da nossa mesa, pelas pessoas que colocaste no nosso caminho e pelas provas que fortaleceram a nossa fé.
 
-Também queremos te agradecer pelas dificuldades, ainda que às vezes tenha sido difícil compreendê-las. Pelas provas que fortaleceram a nossa fé, pelos obstáculos que nos ensinaram a perseverar, pelas perdas que nos lembraram a fragilidade da nossa existência e pelas vezes em que, mesmo nos sentindo fracos, encontramos forças para continuar.
+Perdoa-nos, Pai, as nossas faltas e o bem que deixamos de fazer. Purifica os nossos corações e ajuda-nos a começar o ano reconciliados contigo e entre nós.
 
-Pedimos perdão, Pai, pelas nossas faltas e omissões; pelas ocasiões em que nos deixamos levar pelo orgulho, pela impaciência ou pelo egoísmo; pelas palavras que puderam ferir e pelas oportunidades de fazer o bem que deixamos passar. Purifica os nossos corações e ajuda-nos a começar o novo ano reconciliados contigo e entre nós.
+A nossa confiança não está na sorte, mas em Ti, princípio e fim de todas as coisas, e em Jesus Cristo, teu Filho, que nos abriu o caminho da salvação.
 
-Senhor, a nossa confiança não está posta na sorte, nos astros nem nas promessas passageiras deste mundo. A nossa esperança está posta em Ti, que és o princípio e o fim de todas as coisas, e em Jesus Cristo, teu Filho amado, que se fez homem para nos mostrar o caminho da salvação e nos abrir as portas da vida eterna.
+Nós te encomendamos o ano que começa. Não sabemos o que nos espera, mas sabemos que não caminhamos sozinhos: acompanha-nos com a tua graça e dá-nos sabedoria para distinguir sempre o bem do mal.
 
-Nós te encomendamos o ano que começa. Não sabemos que acontecimentos nos esperam, que alegrias receberemos nem que dificuldades teremos de enfrentar, mas sabemos que não caminhamos sozinhos. Acompanha-nos com a tua graça, ilumina as nossas decisões e dá-nos sabedoria para distinguir sempre o bem do mal.
+Abençoa a nossa família, conserva a nossa união e ensina-nos a querer bem uns aos outros com paciência e generosidade. Lembra-te dos que perderam um ente querido, dos doentes, de quem está sem trabalho e dos que começam o ano sozinhos.
 
-Abençoa a nossa família. Conserva a nossa união, fortalece os nossos laços e ensina-nos a querer bem uns aos outros com paciência, generosidade e sinceridade. Que saibamos estar presentes uns para os outros, compartilhar as nossas bênçãos e nos amparar quando chegarem as dificuldades.
-
-Pedimos especialmente por aqueles que perderam um ente querido, pelos doentes, por quem está sem trabalho, pelas famílias que atravessam momentos de necessidade e por todos os que receberão o novo ano sem companhia nem esperança. Que a tua providência os alcance e que nunca lhes falte o consolo do teu amor.
-
-E quando, daqui a algumas horas, começar um novo ano, permite que o recebamos com um coração agradecido, uma fé renovada e a firme vontade de viver de acordo com o teu Evangelho.
-
-Que cada dia seja uma oportunidade para nos aproximarmos mais de Ti, para amar melhor os nossos irmãos e para dar testemunho da nossa fé com as nossas obras.
-
-Obrigado, Senhor, pelo ano que termina, pelo ano que nos permitiste viver e pelo tempo que, se for a tua vontade, nos concederás. Tudo colocamos em tuas mãos, porque sabemos que a nossa vida encontra em Ti a sua origem, o seu sentido e o seu destino eterno.
+Que recebamos o ano novo com um coração agradecido e uma fé renovada. Tudo colocamos em tuas mãos, porque em Ti a nossa vida encontra a sua origem, o seu sentido e o seu destino eterno.
 
 Por Jesus Cristo, nosso Senhor, que vive e reina contigo na unidade do Espírito Santo, e é Deus pelos séculos dos séculos.
 
