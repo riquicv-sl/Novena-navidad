@@ -57,6 +57,9 @@ const UI_STRINGS = {
 
     tagPeticiones: "Plegaria común",
     titlePeticiones: "Oración de intercesión",
+    peticionCierre: "Oremos al Señor.",
+    peticionTodos: "Todos:",
+    peticionRespuesta: "Escucha, Señor, nuestra oración.",
     silenceLabel: "Intenciones particulares:",
     silenceText: "Quien lo desee puede compartir en voz alta sus intenciones o peticiones particulares: por la familia, los enfermos, las necesidades del hogar y del mundo. Quien lo prefiera, puede presentarlas a Dios en silencio, en su corazón.",
 
@@ -140,6 +143,9 @@ const UI_STRINGS = {
 
     tagPeticiones: "Oração comum",
     titlePeticiones: "Oração de intercessão",
+    peticionCierre: "Rezemos ao Senhor.",
+    peticionTodos: "Todos:",
+    peticionRespuesta: "Senhor, escutai a nossa prece.",
     silenceLabel: "Intenções pessoais:",
     silenceText: "Quem quiser pode compartilhar em voz alta as suas intenções ou pedidos pessoais: pela família, pelos doentes, pelas necessidades do lar e do mundo. Quem preferir, pode apresentá-las a Deus em silêncio, no coração.",
 

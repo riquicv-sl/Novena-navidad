@@ -332,6 +332,51 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Información del día activo
+  // --- PETICIONES DEL DÍA (paso 5) ---
+  // Cada petición termina con "Oremos al Señor." y la respuesta de todos.
+  // Si el día no trae peticiones (datos antiguos), la lista queda oculta.
+  const peticionesLista = document.getElementById('peticiones-lista');
+
+  function renderPeticiones(peticiones) {
+    if (!peticionesLista) return;
+    peticionesLista.innerHTML = '';
+    const hay = Array.isArray(peticiones) && peticiones.length > 0;
+    peticionesLista.hidden = !hay;
+    if (!hay) return;
+
+    const cierre = t('peticionCierre') || '';
+    const todos = t('peticionTodos') || '';
+    const respuesta = t('peticionRespuesta') || '';
+
+    peticiones.forEach((texto) => {
+      const item = document.createElement('div');
+      item.className = 'peticion-item';
+
+      const pTexto = document.createElement('p');
+      pTexto.className = 'peticion-texto';
+      pTexto.appendChild(document.createTextNode(texto + ' '));
+      const spanCierre = document.createElement('span');
+      spanCierre.className = 'peticion-cierre';
+      spanCierre.textContent = cierre;
+      pTexto.appendChild(spanCierre);
+      item.appendChild(pTexto);
+
+      if (respuesta) {
+        const pResp = document.createElement('p');
+        pResp.className = 'peticion-respuesta';
+        const spanTodos = document.createElement('span');
+        spanTodos.className = 'peticion-todos';
+        spanTodos.textContent = todos + ' ';
+        const strong = document.createElement('strong');
+        strong.textContent = respuesta;
+        pResp.appendChild(spanTodos);
+        pResp.appendChild(strong);
+        item.appendChild(pResp);
+      }
+      peticionesLista.appendChild(item);
+    });
+  }
+
   function renderActiveDay() {
     const dayInfo = data().dias.find(d => d.dia === state.currentDay);
     const dayImages = NOVENA_DATA.dias.find(d => d.dia === state.currentDay);
@@ -373,6 +418,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     textReflexion.textContent = dayInfo.reflexion;
     textPeticion.textContent = dayInfo.peticion;
+    renderPeticiones(dayInfo.peticiones);
 
     // Ilustración del día (solo se recarga si cambia la imagen)
     const imageSrc = state.imageStyle === 'vitral' ? dayImages.imagenVitral : dayImages.imagenOrtodoxo;

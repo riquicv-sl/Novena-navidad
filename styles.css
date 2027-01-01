@@ -789,6 +789,37 @@ body {
   background: rgba(124, 26, 46, 0.02);
 }
 
+/* Peticiones breves del paso 5: texto, "Oremos al Señor" y respuesta de todos */
+.peticiones-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin: 0 0 1.4rem;
+}
+.peticiones-lista[hidden] { display: none; }
+.peticion-item {
+  padding-left: 1rem;
+  border-left: 2px solid var(--color-card-border-active);
+}
+.peticion-texto,
+.peticion-respuesta {
+  font-family: var(--font-reading);
+  font-size: calc(1.1rem * var(--font-scale));
+  line-height: 1.6;
+  color: var(--color-text-main);
+  margin: 0;
+}
+.peticion-texto { margin-bottom: 0.3rem; }
+.peticion-cierre { font-weight: 600; }
+.peticion-todos {
+  font-family: var(--font-body);
+  font-size: 0.8em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-accent-gold);
+}
+
 .peticion-personal-box {
   display: flex;
   align-items: flex-start;
